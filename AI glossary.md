@@ -4,7 +4,7 @@ Dec 27, 2026 · @Bonny
 
 ## How to use this glossary
 
-This glossary defines about 105 AI terms covering machine learning basics, large language models, prompting, retrieval, agents, evaluation and running AI in production, listed A–Z. Each entry gives a plain definition and, where useful, an example. Related terms are in the companion [DevOps glossary](<DevOps glossary.md>) and [DevSecOps glossary](<DevSecOps glossary.md>).
+This glossary defines about 105 AI terms covering machine learning basics, large language models, prompting, retrieval, agents, evaluation and running AI in production, listed A–Z. Each entry gives a plain definition and, where useful, an example. Related terms are in the companion [DevOps glossary](<DevOps glossary.md>), [DevSecOps glossary](<DevSecOps glossary.md>) and [IT glossary](<IT glossary.md>).
 
 ## A–C
 

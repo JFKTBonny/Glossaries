@@ -4,7 +4,7 @@ Dec 21, 2026 (updated Dec 27, 2026) · @Bonny
 
 ## How to use this glossary
 
-This glossary defines about 115 core DevOps terms covering delivery pipelines, infrastructure, cloud-native platforms, observability and reliability, listed A–Z. Each entry gives a plain definition and, where useful, an example tool or related term. Security-specific terms are in the companion [DevSecOps glossary](<DevSecOps glossary.md>). AI and machine learning terms are in the [AI glossary](<AI glossary.md>).
+This glossary defines about 115 core DevOps terms covering delivery pipelines, infrastructure, cloud-native platforms, observability and reliability, listed A–Z. Each entry gives a plain definition and, where useful, an example tool or related term. Security-specific terms are in the companion [DevSecOps glossary](<DevSecOps glossary.md>). AI and machine learning terms are in the [AI glossary](<AI glossary.md>), and general IT terms are in the [IT glossary](<IT glossary.md>).
 
 ## A–C
 

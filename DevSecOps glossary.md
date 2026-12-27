@@ -4,7 +4,7 @@ Dec 21, 2026 (updated Dec 27, 2026) · @Bonny
 
 ## How to use this glossary
 
-This glossary defines about 110 DevSecOps terms covering application security testing, supply-chain security, cloud and container security, identity, threat management and compliance, listed A–Z. General delivery terms such as CI/CD, containers and IaC are in the companion [DevOps glossary](<DevOps glossary.md>). AI and machine learning terms are in the [AI glossary](<AI glossary.md>).
+This glossary defines about 110 DevSecOps terms covering application security testing, supply-chain security, cloud and container security, identity, threat management and compliance, listed A–Z. General delivery terms such as CI/CD, containers and IaC are in the companion [DevOps glossary](<DevOps glossary.md>). AI and machine learning terms are in the [AI glossary](<AI glossary.md>), and general IT terms are in the [IT glossary](<IT glossary.md>).
 
 ## A–C
 
